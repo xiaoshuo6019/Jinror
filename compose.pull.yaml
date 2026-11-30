@@ -1,0 +1,26 @@
+services:
+  relay:
+    image: ghcr.io/xiaoshuo6019/jinror-relay:0.6.7
+    pull_policy: always
+    environment:
+      ASPNETCORE_HTTP_PORTS: "17070"
+      ASPNETCORE_ENVIRONMENT: Production
+      JINROR_RELAY_DATA_DIR: /data
+      JINROR_ADMISSION_MODE: Required
+      JINROR_ADMIN_PATH: ${JINROR_ADMIN_PATH:-}
+      JINROR_TRUSTED_PROXY_IPS: ${JINROR_TRUSTED_PROXY_IPS:-}
+    ports:
+      - "17070:17070"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    volumes:
+      - relay_data:/data
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  relay_data:
