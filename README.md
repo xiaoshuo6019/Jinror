@@ -11,7 +11,7 @@
 | 组件 | 下载与安装 |
 | --- | --- |
 | Windows 1.0.11 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 windows-1.0.11.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
-| 云镜 1.0.2 · AMD64 / ARM64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载对应架构的离线包，或从 [GitHub Packages](https://github.com/xiaoshuo6019/jinror/pkgs/container/jinror-relay) 拉取 1.0.2 镜像 |
+| 云镜 1.0.2 · AMD64 / ARM64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载对应架构的离线包，或使用[完整在线部署 YAML](compose.cloud-1.x.yaml)直接拉取镜像 |
 
 [查看本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.11) · [查看新版安装说明](docs/install-1.x.md)
 

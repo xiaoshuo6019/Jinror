@@ -1,0 +1,27 @@
+name: yunjing100
+services:
+  platform:
+    image: ghcr.io/xiaoshuo6019/jinror-relay:latest
+    pull_policy: always
+    environment:
+      ASPNETCORE_HTTP_PORTS: "17070"
+      ASPNETCORE_ENVIRONMENT: Production
+      JINROR_RELAY_DATA_DIR: /data
+      JINROR_ADMISSION_MODE: Required
+      JINROR_ADMIN_PATH: ${JINROR_ADMIN_PATH:-}
+      JINROR_TRUSTED_PROXY_IPS: ${JINROR_TRUSTED_PROXY_IPS:-}
+    ports:
+      - "${YUNJING_PORT:-17070}:17070"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    volumes:
+      - cloud_data_v1:/data
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  cloud_data_v1:

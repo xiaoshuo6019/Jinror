@@ -8,6 +8,61 @@
 - Windows 请先在旧程序中点击“退出程序”，再运行新文件夹中的完整软件包；不要单独复制 EXE 或覆盖旧目录。
 - **手机版尚未适配云镜 1.x，本次不提供 Android APK。** 手机浏览器可管理云镜平台，本版未提供新版手机远控客户端或浏览器远程桌面。
 
+## 云镜在线部署（完整 YAML）
+
+[下载在线部署 YAML](../compose.cloud-1.x.yaml) · [直接下载原文件](https://raw.githubusercontent.com/xiaoshuo6019/jinror/main/compose.cloud-1.x.yaml)
+
+电脑和 ARM64 NAS 使用同一份文件，由 Docker 自动选择架构。以下是完整内容，可下载使用，也可直接粘贴到 NAS 的 Compose 项目中。在线版使用完整 GHCR 地址和 pull_policy: always；离线包的 never 配置仅用于已导入本地镜像的离线部署。
+
+~~~yaml
+name: yunjing100
+services:
+  platform:
+    image: ghcr.io/xiaoshuo6019/jinror-relay:latest
+    pull_policy: always
+    environment:
+      ASPNETCORE_HTTP_PORTS: "17070"
+      ASPNETCORE_ENVIRONMENT: Production
+      JINROR_RELAY_DATA_DIR: /data
+      JINROR_ADMISSION_MODE: Required
+      JINROR_ADMIN_PATH: ${JINROR_ADMIN_PATH:-}
+      JINROR_TRUSTED_PROXY_IPS: ${JINROR_TRUSTED_PROXY_IPS:-}
+    ports:
+      - "${YUNJING_PORT:-17070}:17070"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    volumes:
+      - cloud_data_v1:/data
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  cloud_data_v1:
+~~~
+
+### 首次部署步骤
+
+1. 按上面的安装要求备份旧平台，使用独立项目和全新空白资料卷。该模板保留项目名 yunjing100；若同名旧项目已存在，需先处理项目隔离，不能仅换目录就认为资料已隔离。旧服务仍占用17070端口时，先在备份后停止旧服务或另选对外端口。
+2. 将在线 YAML 保存为 compose.cloud-1.x.yaml。可信代理地址在项目环境变量 JINROR_TRUSTED_PROXY_IPS 或同目录 .env 中填写，只填直接连入云镜的最后一级代理精确 IP；直连时可留空。端口默认17070，管理入口可留空。
+3. 在新部署目录运行：
+
+~~~sh
+docker compose -f compose.cloud-1.x.yaml pull platform
+docker compose -f compose.cloud-1.x.yaml up -d
+~~~
+
+NAS 图形界面用户：下载或粘贴上面的完整 YAML，配置实际代理地址，选择拉取镜像并创建新项目。对外仍需有效 HTTPS/WSS 和支持 WebSocket 的反向代理。
+
+### latest 与旧镜像
+
+本次发布的 latest 对应云镜1.0.2；以后 latest 会随新发布变化。需要固定本次版本时，仅将 image 行末尾的 :latest 换成 :1.0.2，保留 pull_policy: always。拉取新镜像并不会自动替换已运行容器；网页仍是旧版本时，还需确认项目是否重新创建了容器。
+
+本页提供的是云镜1.x配置。仓库原 compose.pull.yaml 属于旧0.x部署，不作为本账号版的安装文件。不要把旧版资料卷直接用于本次全新安装。
+
 ## 云镜离线部署
 
 1. 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.11)选择架构：普通 x86-64 NAS / 服务器使用 amd64-1.0.2.zip，ARM64 设备使用 arm64-1.0.2.zip。
@@ -26,23 +81,6 @@ docker compose up -d
 ~~~
 
 配套 Compose 保留原项目名、端口、环境变量和数据卷设置，仅将镜像版本调整为 1.0.2。请勿直接在旧项目目录执行覆盖更新；NAS 图形界面中的项目与资料隔离方式请按自己的环境确认。本说明不会自动清空旧资料。
-
-## 在线拉取
-
-多架构镜像：
-
-~~~sh
-docker pull ghcr.io/xiaoshuo6019/jinror-relay:1.0.2
-~~~
-
-若配合离线包内 pull_policy 为 never 的原 Compose 使用，需将对应架构公共镜像另加配套本地名称。例如 AMD64：
-
-~~~sh
-docker pull ghcr.io/xiaoshuo6019/jinror-relay:amd64-1.0.2
-docker tag ghcr.io/xiaoshuo6019/jinror-relay:amd64-1.0.2 jinror-relay:amd64-1.0.2
-~~~
-
-ARM64 将上述两处架构名称换成 arm64。首次部署和数据备份要求与离线方式相同。
 
 ## 首次管理与账号连接
 
