@@ -4,7 +4,7 @@
 
 ## 正式版下载
 
-当前正式版：**Windows 1.0.11 / 云镜 1.0.2**。Android 0.2.3 本次未更新。
+当前正式版：**Windows 1.0.11 / 云镜 1.0.2**。**手机版尚未适配云镜 1.x，本次不提供安卓版下载。**
 
 **本次为全新账号版本，不支持旧版直接升级或覆盖安装。请重新部署云镜平台，并下载 Windows 完整软件包，解压到新文件夹后运行。旧版数据请先备份保留，新旧版本分别存放。**
 
@@ -12,7 +12,6 @@
 | --- | --- |
 | Windows 1.0.11 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 windows-1.0.11.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
 | 云镜 1.0.2 · AMD64 / ARM64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载对应架构的离线包，或从 [GitHub Packages](https://github.com/xiaoshuo6019/jinror/pkgs/container/jinror-relay) 拉取 1.0.2 镜像 |
-| Android 0.2.3 · 旧版 | APK 本次未变，沿用原 0.x 中继与配对流程，不属于本次 1.x 账号版；[查看旧版指南](docs/install-and-pair.md) |
 
 [查看本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.11) · [查看新版安装说明](docs/install-1.x.md)
 
@@ -32,7 +31,7 @@
 
 ## 软件界面
 
-点击截图查看原图。Windows 与 Web 为隔离示例环境，设备及账号均为示例；Web 设备在线数据为演示数据。Android 截图沿用原版。
+点击截图查看原图。Windows 与 Web 为隔离示例环境，设备及账号均为示例；Web 设备在线数据为演示数据。Android 截图为旧版历史界面，仅作展示，不适用于本次 1.x。
 
 ### Windows · 云镜与设备
 
@@ -46,7 +45,7 @@
 
 [![云镜 Web 账号与设备管理](screenshots/web.png)](screenshots/web.png)
 
-### Android · 旧版设置
+### Android · 旧版历史界面（不适用于 1.x）
 
 <a href="screenshots/android.png"><img src="screenshots/android.png" width="320" alt="Android 旧版设置"></a>
 
