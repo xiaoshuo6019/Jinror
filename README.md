@@ -4,23 +4,26 @@
 
 ## 正式版下载
 
-当前正式版：**Windows 1.0.13 / Android 1.0.0 / 云镜 1.0.2**。安卓版已加入云镜1.x账号和临时远控入口，用于控制Windows电脑。
+当前正式版：**Windows 1.0.14 / Android 1.0.0 / 云镜 1.0.3**。安卓版已加入云镜1.x账号和临时远控入口，用于控制Windows电脑。
 
-**本次为全新账号版本，不支持旧版直接升级或覆盖安装。Windows 完整软件包请解压到新文件夹后运行；旧0.x云镜需全新部署，已有1.0.2无需变动。旧版数据请先备份保留，新旧版本分别存放。**
+**旧0.x迁移到账号版需全新安装，先备份保留旧资料。Windows完整ZIP请解压到新文件夹；已有1.x可使用程序内“导入ZIP／安装并重启”，安装会断开当前连接，完成后重新连接。已有1.x云镜更新到1.0.3时，备份并保留原配置和资料卷，更新镜像后重新创建容器。**
 
 | 组件 | 下载与安装 |
 | --- | --- |
-| Windows 1.0.13 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 windows-1.0.13.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
+| Windows 1.0.14 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 windows-1.0.14.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
 | Android 1.0.0 · ARM64 / x86-64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 jinror-1.0.0.apk；旧0.x资料不迁移 |
-| 云镜 1.0.2 · AMD64 / ARM64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载对应架构的离线包，或使用[完整在线部署 YAML](compose.cloud-1.x.yaml)直接拉取镜像 |
+| 云镜 1.0.3 · AMD64 / ARM64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载对应架构的离线包，或使用[完整在线部署 YAML](compose.cloud-1.x.yaml)直接拉取镜像 |
 
-[查看本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.13) · [查看新版安装说明](docs/install-1.x.md)
+[查看本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.14) · [查看新版安装说明](docs/install-1.x.md)
 
-已部署云镜1.0.2的用户，本次无需更新平台或修改YAML；从旧0.x迁移时仍需遵守全新安装要求。
+设备改名需要将云镜更新到1.0.3；YAML、环境变量和资料卷保持原设置。Android沿用1.0.0原安装包。
 
 ## 本次更新
 
-Windows 1.0.13整理会话结束显示与详情布局：结束后显示“已断开”，新增固定到秒的断开日期时间；时间与流量分列，底部按钮对齐并为提示留白。Android 1.0.0与云镜1.0.2沿用原版。
+- Windows 1.0.14：关闭或到期的临时通道统一显示“临时通道未开放”；重新开放后继续显示倒计时。
+- Windows 1.0.14：修复后台设备列表遇到普通403访问拒绝或HTML拦截页时可能误清除登录的问题，恢复网络后可继续使用；平台明确撤销授权、账号到期和主动退出仍生效。
+- 云镜1.0.3：恢复账号设备名旁的编辑入口，支持在线和离线改名，重新登录、重连及平台重启后保留。
+- Android继续使用1.0.0。
 
 ## 日常使用
 
@@ -40,7 +43,7 @@ Windows 1.0.13整理会话结束显示与详情布局：结束后显示“已断
 
 ## 软件界面
 
-点击截图查看原图。Windows 与 Web 为隔离示例环境，设备及账号均为示例；Web 设备在线数据为演示数据。Android 1.x截图来自独立模拟器；旧版历史截图另行保留。
+点击截图查看原图。Windows 与 Web 为隔离示例环境，设备及账号均为示例；Web 设备为隔离测试账号下的示例设备。Android 1.x截图来自独立模拟器；旧版历史截图另行保留。
 
 ### Windows · 云镜与设备
 
@@ -65,6 +68,10 @@ Windows 1.0.13整理会话结束显示与详情布局：结束后显示“已断
 ### 云镜 Web · 账号与设备
 
 [![云镜 Web 账号与设备管理](screenshots/web.png)](screenshots/web.png)
+
+### 云镜 Web · 修改设备名称
+
+[![云镜修改设备名称](screenshots/web-device-rename.png)](screenshots/web-device-rename.png)
 
 ### Android · 旧版历史界面（不适用于 1.x）
 
