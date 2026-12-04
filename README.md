@@ -2,6 +2,43 @@
 
 镜（jinror）是一款通过自托管云镜平台使用的远程桌面工具。Windows 客户端支持账号设备管理和六位码临时远控；云镜 Web 用于管理员维护账号、设备及临时通道。
 
+
+## 软件界面
+
+点击截图查看原图。Windows 与 Web 为隔离示例环境，设备及账号均为示例；Web 设备为隔离测试账号下的示例设备。Android 1.x截图来自独立模拟器；旧版历史截图另行保留。
+
+### Windows · 云镜与设备
+
+[![Windows 云镜与设备设置](screenshots/windows.png)](screenshots/windows.png)
+
+### Windows · 会话详情与断开时间
+
+[![Windows会话详情与断开时间](screenshots/windows-session.png)](screenshots/windows-session.png)
+
+### Windows · 临时远控
+
+[![Windows 临时远控](screenshots/temporary.png)](screenshots/temporary.png)
+
+### Windows · 独立临时平台
+
+[![Windows临时平台地址开关](screenshots/temporary-platform-windows.png)](screenshots/temporary-platform-windows.png)
+
+### Android 1.x · 账号与临时远控
+
+<a href="screenshots/android-account-1.x.png"><img src="screenshots/android-account-1.x.png" width="320" alt="Android1.x账号设备页"></a> <a href="screenshots/android-temporary-1.x.png"><img src="screenshots/android-temporary-1.x.png" width="320" alt="Android1.x临时远控页"></a>
+
+### 云镜 Web · 账号与设备
+
+[![云镜 Web 账号与设备管理](screenshots/web.png)](screenshots/web.png)
+
+### 云镜 Web · 修改设备名称
+
+[![云镜修改设备名称](screenshots/web-device-rename.png)](screenshots/web-device-rename.png)
+
+### Android · 旧版历史界面（不适用于 1.x）
+
+<a href="screenshots/android.png"><img src="screenshots/android.png" width="320" alt="Android 旧版设置"></a>
+
 ## 正式版下载
 
 当前正式版：**Windows 1.0.14 / Android 1.0.0 / 云镜 1.0.3**。安卓版已加入云镜1.x账号和临时远控入口，用于控制Windows电脑。
@@ -40,41 +77,5 @@
 4. 临时通道到期后，已连接会话可继续，不能新建连接；管理员可一键断开所有临时连接。
 
 安卓底栏为“设备 / 临时远控 / 设置”。在设备页登录云镜账号，或在临时远控页输入电脑提供的六位码。设置中的“云镜管理”使用手机浏览器打开管理员提供的完整HTTPS管理入口。
-
-## 软件界面
-
-点击截图查看原图。Windows 与 Web 为隔离示例环境，设备及账号均为示例；Web 设备为隔离测试账号下的示例设备。Android 1.x截图来自独立模拟器；旧版历史截图另行保留。
-
-### Windows · 云镜与设备
-
-[![Windows 云镜与设备设置](screenshots/windows.png)](screenshots/windows.png)
-
-### Windows · 会话详情与断开时间
-
-[![Windows会话详情与断开时间](screenshots/windows-session.png)](screenshots/windows-session.png)
-
-### Windows · 临时远控
-
-[![Windows 临时远控](screenshots/temporary.png)](screenshots/temporary.png)
-
-### Windows · 独立临时平台
-
-[![Windows临时平台地址开关](screenshots/temporary-platform-windows.png)](screenshots/temporary-platform-windows.png)
-
-### Android 1.x · 账号与临时远控
-
-<a href="screenshots/android-account-1.x.png"><img src="screenshots/android-account-1.x.png" width="320" alt="Android1.x账号设备页"></a> <a href="screenshots/android-temporary-1.x.png"><img src="screenshots/android-temporary-1.x.png" width="320" alt="Android1.x临时远控页"></a>
-
-### 云镜 Web · 账号与设备
-
-[![云镜 Web 账号与设备管理](screenshots/web.png)](screenshots/web.png)
-
-### 云镜 Web · 修改设备名称
-
-[![云镜修改设备名称](screenshots/web-device-rename.png)](screenshots/web-device-rename.png)
-
-### Android · 旧版历史界面（不适用于 1.x）
-
-<a href="screenshots/android.png"><img src="screenshots/android.png" width="320" alt="Android 旧版设置"></a>
 
 开发维护：xiaoshuo6019
