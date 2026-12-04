@@ -4,19 +4,23 @@
 
 ## 正式版下载
 
-当前正式版：**Windows 1.0.12 / Android 1.0.0 / 云镜 1.0.2**。安卓版已加入云镜1.x账号和临时远控入口，用于控制Windows电脑。
+当前正式版：**Windows 1.0.13 / Android 1.0.0 / 云镜 1.0.2**。安卓版已加入云镜1.x账号和临时远控入口，用于控制Windows电脑。
 
 **本次为全新账号版本，不支持旧版直接升级或覆盖安装。Windows 完整软件包请解压到新文件夹后运行；旧0.x云镜需全新部署，已有1.0.2无需变动。旧版数据请先备份保留，新旧版本分别存放。**
 
 | 组件 | 下载与安装 |
 | --- | --- |
-| Windows 1.0.12 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 windows-1.0.12.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
+| Windows 1.0.13 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 windows-1.0.13.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
 | Android 1.0.0 · ARM64 / x86-64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 jinror-1.0.0.apk；旧0.x资料不迁移 |
 | 云镜 1.0.2 · AMD64 / ARM64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载对应架构的离线包，或使用[完整在线部署 YAML](compose.cloud-1.x.yaml)直接拉取镜像 |
 
-[查看本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.12) · [查看新版安装说明](docs/install-1.x.md)
+[查看本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.13) · [查看新版安装说明](docs/install-1.x.md)
 
 已部署云镜1.0.2的用户，本次无需更新平台或修改YAML；从旧0.x迁移时仍需遵守全新安装要求。
+
+## 本次更新
+
+Windows 1.0.13整理会话结束显示与详情布局：结束后显示“已断开”，新增固定到秒的断开日期时间；时间与流量分列，底部按钮对齐并为提示留白。Android 1.0.0与云镜1.0.2沿用原版。
 
 ## 日常使用
 
@@ -41,6 +45,10 @@
 ### Windows · 云镜与设备
 
 [![Windows 云镜与设备设置](screenshots/windows.png)](screenshots/windows.png)
+
+### Windows · 会话详情与断开时间
+
+[![Windows会话详情与断开时间](screenshots/windows-session.png)](screenshots/windows-session.png)
 
 ### Windows · 临时远控
 
