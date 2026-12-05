@@ -11,9 +11,11 @@
 
 [![Windows 云镜与设备设置](screenshots/windows.png)](screenshots/windows.png)
 
-### Windows · 无损快捷开关与登陆设置
+### Windows · 主界面与登陆设置
 
-[![Windows 无损快捷开关](screenshots/windows-lossless.png)](screenshots/windows-lossless.png)
+[![Windows 主界面](screenshots/windows-lossless.png)](screenshots/windows-lossless.png)
+
+主界面已移除无损快捷开关，本机被控无损策略请在设置页调整。
 
 [![Windows 登陆设置，密码选填](screenshots/windows-login.png)](screenshots/windows-login.png)
 
@@ -47,26 +49,26 @@
 
 ## 正式版下载
 
-当前正式版：**Windows 1.0.15 / Android 1.0.0 / 云镜 1.0.3**。安卓版已加入云镜1.x账号和临时远控入口，用于控制Windows电脑。
+当前正式版：**Windows 1.0.16 / Android 1.0.0 / 云镜 1.0.3**。安卓版已加入云镜1.x账号和临时远控入口，用于控制Windows电脑。
 
 **旧0.x迁移到账号版需全新安装，先备份保留旧资料。Windows完整ZIP请解压到新文件夹；已有1.x可使用程序内“导入ZIP／安装并重启”，安装会断开当前连接，完成后重新连接。已有1.x云镜更新到1.0.3时，备份并保留原配置和资料卷，更新镜像后重新创建容器。**
 
 | 组件 | 下载与安装 |
 | --- | --- |
-| Windows 1.0.15 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 windows-1.0.15.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
+| Windows 1.0.16 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 windows-1.0.16.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
 | Android 1.0.0 · ARM64 / x86-64 | 在[Android 1.0.0 所在发布页](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.13)下载 jinror-1.0.0.apk；本次不重编，旧0.x资料不迁移 |
 | 云镜 1.0.3 · AMD64 / ARM64 | 使用[完整在线部署 YAML](compose.cloud-1.x.yaml)拉取镜像；本次 Windows 发布不附云镜离线包 |
 
-[查看本次更新清单](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.15) · [查看新版安装说明](docs/install-1.x.md)
+[查看本次更新清单](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.16) · [查看新版安装说明](docs/install-1.x.md)
 
 设备改名需要将云镜更新到1.0.3；YAML、环境变量和资料卷保持原设置。Android沿用1.0.0原安装包。
 
 ## 本次更新
 
-- Windows 1.0.15：主界面“性能模式”一行，在“清晰”左侧增加默认关闭的无损快捷开关，与原设置页同步；作用于本机被控，开启需管理员确认，调整后需重连。
-- Windows 1.0.15：“本机连接该设备”入口改为“登陆设置”，连接前可选择只保存 Windows 账号，或同时保存账号和密码，后者由内嵌远程桌面自动提交登录。清空密码后保存可恢复只记账号。
-- 密码仅在本机加密保存，按平台、账号、设备及公钥隔离；保留 Windows 认证、NLA、证书确认和被控端授权。远端强制重新认证或使用外部远程桌面时，仍可能需要手工登录。
-- 只改上述区域及必要逻辑，主界面原布局和滚动策略保持，常规 920×560 窗口不新增滚动条。Android继续1.0.0，云镜继续1.0.3，本次不重编。
+- Windows 1.0.16：优化完整包体积，从104.55MiB降至77.67MiB，减少25.71%；保留独立升级、安装重启和失败恢复。
+- 任务栏入口分别显示“镜 v1.0.16 主界面”和“镜 v1.0.16 远程窗口”，便于区分；窗口内电脑名及目标名称保留。
+- 主界面“无损”快捷开关已按用户选择移除，避免把本机被控策略误解为当前远程画质；本机无损设置仅在设置页保留，远程窗口仍显示远端电脑回报的状态。
+- 保留1.0.15的登陆设置、账号密码选填保存和此前登录保持等修复，其余布局及原滚动规则保持。Android继续1.0.0，云镜继续1.0.3，本次不重新发布。
 
 ## 日常使用
 
