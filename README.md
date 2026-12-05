@@ -1,6 +1,6 @@
-# 镜 · jinror
+# 镜 · Jinror
 
-镜（jinror）是一款通过自托管云镜平台使用的远程桌面工具。Windows 客户端支持账号设备管理和六位码临时远控；云镜 Web 用于管理员维护账号、设备及临时通道。
+镜（Jinror）是一款通过自托管云镜平台使用的远程桌面工具。Windows 客户端支持账号设备管理和六位码临时远控；云镜 Web 用于管理员维护账号、设备及临时通道。
 
 
 ## 软件界面
@@ -53,11 +53,11 @@
 
 | 组件 | 下载与安装 |
 | --- | --- |
-| Windows 1.0.15 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 windows-1.0.15.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
-| Android 1.0.0 · ARM64 / x86-64 | 在[Android 1.0.0 所在发布页](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.13)下载 jinror-1.0.0.apk；本次不重编，旧0.x资料不迁移 |
+| Windows 1.0.15 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 windows-1.0.15.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
+| Android 1.0.0 · ARM64 / x86-64 | 在[Android 1.0.0 所在发布页](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.13)下载 jinror-1.0.0.apk；本次不重编，旧0.x资料不迁移 |
 | 云镜 1.0.3 · AMD64 / ARM64 | 使用[完整在线部署 YAML](compose.cloud-1.x.yaml)拉取镜像；本次 Windows 发布不附云镜离线包 |
 
-[查看本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.15) · [查看新版安装说明](docs/install-1.x.md)
+[查看本次更新清单](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.15) · [查看新版安装说明](docs/install-1.x.md)
 
 设备改名需要将云镜更新到1.0.3；YAML、环境变量和资料卷保持原设置。Android沿用1.0.0原安装包。
 

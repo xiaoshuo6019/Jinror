@@ -1,4 +1,4 @@
-# 镜 Windows 1.0.15 / Android 1.0.0 / 云镜 1.0.3 安装说明
+# 镜 Jinror Windows 1.0.15 / Android 1.0.0 / 云镜 1.0.3 安装说明
 
 ## 先看安装要求
 
@@ -26,7 +26,7 @@
 
 ## 云镜在线部署（完整 YAML）
 
-[下载在线部署 YAML](../compose.cloud-1.x.yaml) · [直接下载原文件](https://raw.githubusercontent.com/xiaoshuo6019/jinror/main/compose.cloud-1.x.yaml)
+[下载在线部署 YAML](../compose.cloud-1.x.yaml) · [直接下载原文件](https://raw.githubusercontent.com/xiaoshuo6019/Jinror/main/compose.cloud-1.x.yaml)
 
 电脑和 ARM64 NAS 使用同一份文件，由 Docker 自动选择架构。以下是完整内容，可下载使用，也可直接粘贴到 NAS 的 Compose 项目中。在线版使用完整 GHCR 地址和 pull_policy: always；离线包的 never 配置仅用于已导入本地镜像的离线部署。
 
@@ -124,7 +124,7 @@ docker compose up -d
 
 ## Android 1.0.0
 
-1. 从[Android 1.0.0 所在发布页](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.13)下载 jinror-1.0.0.apk。包名与历史签名保持一致，本包包含ARM64和x86-64，最低Android8.0。旧0.x资料不迁移。
+1. 从[Android 1.0.0 所在发布页](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.13)下载 jinror-1.0.0.apk。包名与历史签名保持一致，本包包含ARM64和x86-64，最低Android8.0。旧0.x资料不迁移。
 2. 在“设备”页填写账号平台地址并登录；注册未开放时按钮置灰，已有账号仍可登录。
 3. 临时远控无需退出账号：填写双方共同使用的临时平台地址，输入Windows被控端提供的六位码，现场同意后按原流程进行Windows登录。
 4. 临时连接失败或结束后恢复原账号连接；独立地址与开关下次打开继续使用。
@@ -138,4 +138,4 @@ Web 管理页集中显示账号与设备，在线设备名称及状态文字标�
 
 Web 远控为预留入口，本版未提供浏览器远程桌面。
 
-[回到首页查看新版界面](../README.md#软件界面) · [本次更新清单](https://github.com/xiaoshuo6019/jinror/releases/tag/v1.0.15)
+[回到首页查看新版界面](../README.md#软件界面) · [本次更新清单](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.15)

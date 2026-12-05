@@ -1,4 +1,4 @@
-# 镜 · jinror 安装使用指南
+# 镜 · Jinror 安装使用指南
 
 以「手机连接家用电脑」为例。家用电脑安装 Windows 版并保持运行，手机安装安卓端。用另一台 Windows 电脑控制时，两台电脑都安装 Windows 版。
 
@@ -8,7 +8,7 @@
 
 ## 2. 部署中继服务
 
-中继运行在 NAS 或服务器上，负责设备上线、准入和转发。镜像发布在 [GitHub Packages](https://github.com/xiaoshuo6019/jinror/pkgs/container/jinror-relay)，以下示例固定使用 `ghcr.io/xiaoshuo6019/jinror-relay:0.6.7`，Docker 会选择 AMD64 或 ARM64 对应的镜像。
+中继运行在 NAS 或服务器上，负责设备上线、准入和转发。镜像发布在 [GitHub Packages](https://github.com/xiaoshuo6019/Jinror/pkgs/container/jinror-relay)，以下示例固定使用 `ghcr.io/xiaoshuo6019/jinror-relay:0.6.7`，Docker 会选择 AMD64 或 ARM64 对应的镜像。
 
 ### 全新安装
 
@@ -37,7 +37,7 @@ docker compose up -d relay
 
 ## 3. 安装客户端并加入中继
 
-1. 在[客户端发布页](https://github.com/xiaoshuo6019/jinror/releases/latest)下载 Windows ZIP 和安卓 APK。Windows 完整解压后运行 `jinror.exe`，安卓打开 APK 并按系统提示安装。
+1. 在[客户端发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 Windows ZIP 和安卓 APK。Windows 完整解压后运行 `jinror.exe`，安卓打开 APK 并按系统提示安装。
 2. Windows 打开「设置 → 中继」，安卓打开「设置 → 中继配对」。两端填写同一个中继 HTTPS／WSS 地址，例如 `https://relay.example.com`，并保存。安卓管理员登录单独填写完整 HTTPS 管理入口。
 3. 管理员在 Web「管理设置 → 邀请码」点「生成一次性邀请码」。每台设备使用各自的加入码，在 Windows 的中继准入区或安卓的「加入中继服务」中点击「加入此中继」，等候成功提示。中继连接成功后，还需要完成这一步才能获得设备准入。
 
