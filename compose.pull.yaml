@@ -9,6 +9,8 @@ services:
       JINROR_ADMISSION_MODE: Required
       JINROR_ADMIN_PATH: ${JINROR_ADMIN_PATH:-}
       JINROR_TRUSTED_PROXY_IPS: ${JINROR_TRUSTED_PROXY_IPS:-}
+      #如果反代项目的ip和镜ip相同的话“JINROR_TRUSTED_PROXY_IPS”不需要修改，
+      #如果不是同一设备那就要修改成 反代项目的ip：“JINROR_TRUSTED_PROXY_IPS x.x.x.x”
     ports:
       - "17070:17070"
     restart: unless-stopped
