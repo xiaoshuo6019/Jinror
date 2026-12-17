@@ -3,72 +3,58 @@
 镜（Jinror）是一款通过自托管云镜平台使用的远程桌面工具。Windows 客户端支持账号设备管理和六位码临时远控；云镜 Web 和 Android App 可用于管理员维护账号、设备及临时通道。
 
 
-## 软件界面
+## 新版界面预览 · 1.1.3
 
-点击截图查看原图。Windows 与 Web 为隔离示例环境，设备及账号均为示例；Web 设备为隔离测试账号下的示例设备。Android 1.x截图来自独立模拟器；旧版历史截图另行保留。
+以下为已审核的新版界面设计原图，账号、设备、文件和传输数据均为示例。点击图片可查看原图。1.1.3 尚未公开发布，当前正式安装包为 1.1.2。
 
-### Windows · 云镜与设备
+### Windows
 
-[![Windows 云镜与设备设置](screenshots/windows.png)](screenshots/windows.png)
+| 远程协助 | 文件互传 |
+|:---:|:---:|
+| [![Windows · 远程协助](screenshots/release-1.1.3/windows-assistance-light.png)](screenshots/release-1.1.3/windows-assistance-light.png) | [![Windows · 文件互传](screenshots/release-1.1.3/windows-transfer-dark.png)](screenshots/release-1.1.3/windows-transfer-dark.png) |
 
-### Windows · 主界面与登陆设置
+### 安卓手机
 
-[![Windows 主界面](screenshots/windows-lossless.png)](screenshots/windows-lossless.png)
+| 设备列表 | 文件互传 |
+|:---:|:---:|
+| <a href="screenshots/release-1.1.3/android-devices-light.png"><img src="screenshots/release-1.1.3/android-devices-light.png" width="320" alt="安卓手机 · 设备列表"></a> | <a href="screenshots/release-1.1.3/android-transfer-dark.png"><img src="screenshots/release-1.1.3/android-transfer-dark.png" width="320" alt="安卓手机 · 文件互传"></a> |
 
-主界面已移除无损快捷开关，本机被控无损策略请在设置页调整。
+### 安卓平板
 
-[![Windows 登陆设置，密码选填](screenshots/windows-login.png)](screenshots/windows-login.png)
+| 浮动键盘 | 横屏互传 |
+|:---:|:---:|
+| [![安卓平板 · 浮动键盘](screenshots/release-1.1.3/tablet-keyboard-light.png)](screenshots/release-1.1.3/tablet-keyboard-light.png) | [![安卓平板 · 横屏互传](screenshots/release-1.1.3/tablet-transfer-dark.png)](screenshots/release-1.1.3/tablet-transfer-dark.png) |
 
-### Windows · 会话详情与断开时间
+### 云镜
 
-[![Windows会话详情与断开时间](screenshots/windows-session.png)](screenshots/windows-session.png)
+| 账号与设备 | 管理设置 |
+|:---:|:---:|
+| [![云镜 · 账号与设备](screenshots/release-1.1.3/cloud-users-light.png)](screenshots/release-1.1.3/cloud-users-light.png) | [![云镜 · 管理设置](screenshots/release-1.1.3/cloud-settings-dark.png)](screenshots/release-1.1.3/cloud-settings-dark.png) |
 
-### Windows · 临时远控
-
-[![Windows 临时远控](screenshots/temporary.png)](screenshots/temporary.png)
-
-### Windows · 独立临时平台
-
-[![Windows临时平台地址开关](screenshots/temporary-platform-windows.png)](screenshots/temporary-platform-windows.png)
-
-### Android 1.x · 账号与临时远控
-
-<a href="screenshots/android-account-1.x.png"><img src="screenshots/android-account-1.x.png" width="320" alt="Android1.x账号设备页"></a> <a href="screenshots/android-temporary-1.x.png"><img src="screenshots/android-temporary-1.x.png" width="320" alt="Android1.x临时远控页"></a>
-
-### 云镜 Web · 账号与设备
-
-[![云镜 Web 账号与设备管理](screenshots/web.png)](screenshots/web.png)
-
-### 云镜 Web · 修改设备名称
-
-[![云镜修改设备名称](screenshots/web-device-rename.png)](screenshots/web-device-rename.png)
-
-### Android · 旧版历史界面（不适用于 1.x）
-
-<a href="screenshots/android.png"><img src="screenshots/android.png" width="320" alt="Android 旧版设置"></a>
+[图片索引与 SHA256](screenshots/release-1.1.3/manifest.json) · [图标许可](screenshots/release-1.1.3/lucide-LICENSE.txt)
 
 ## 正式版下载
 
-当前正式版：**Windows 1.0.19 / Android 1.0.2 / 云镜 1.0.6**。安卓版支持在线电脑绿色标识、App 内原生云镜管理和预设 Windows 账号密码，用于控制 Windows 电脑。
+当前正式版：**Windows 1.1.2 / Android 1.1.2 / 云镜 1.1.2**。安卓版支持在线电脑绿色标识、App 内原生云镜管理和预设 Windows 账号密码，用于控制 Windows 电脑。
 
-**旧0.x迁移到账号版需全新安装，先备份保留旧资料。Windows完整ZIP请解压到新文件夹；已有1.x可使用程序内“导入ZIP／安装并重启”，安装会断开当前连接，完成后重新连接。已有1.x云镜更新到1.0.6时，备份并保留原配置和资料卷，更新镜像后重新创建容器。**
+**旧0.x迁移到账号版需全新安装，先备份保留旧资料。Windows完整ZIP请解压到新文件夹；已有1.x可使用程序内“导入ZIP／安装并重启”，安装会断开当前连接，完成后重新连接。已有1.x云镜更新到1.1.2时，备份并保留原配置和资料卷，更新镜像后重新创建容器。**
 
 | 组件 | 下载与安装 |
 | --- | --- |
-| Windows 1.0.19 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 windows-1.0.19.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
-| Android 1.0.2 · ARM64 / x86-64 | 在[Android 1.0.2 所在发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 jinror-1.0.2.apk；已有1.x可安装新版，旧0.x资料不迁移 |
-| 云镜 1.0.6 · AMD64 / ARM64 | 使用[完整在线部署 YAML](compose.cloud-1.x.yaml)拉取镜像，或在正式版发布页下载 amd64-1.0.6.zip / arm64-1.0.6.zip |
+| Windows 1.1.2 · x64 | 在[正式版发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 windows-1.1.2.zip，完整解压到新文件夹，进入 jinror 运行 jinror.exe |
+| Android 1.1.2 · ARM64 / x86-64 | 在[Android 1.1.2 所在发布页](https://github.com/xiaoshuo6019/Jinror/releases/latest)下载 jinror-1.1.2.apk；已有1.x可安装新版，旧0.x资料不迁移 |
+| 云镜 1.1.2 · AMD64 / ARM64 | 使用[完整在线部署 YAML](compose.cloud-1.x.yaml)拉取镜像，或在正式版发布页下载 amd64-1.1.2.zip / arm64-1.1.2.zip |
 
-[查看本次更新清单](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.0.19) · [查看新版安装说明](docs/install-1.x.md)
+[查看本次更新清单](https://github.com/xiaoshuo6019/Jinror/releases/tag/v1.1.2) · [查看新版安装说明](docs/install-1.x.md)
 
-Windows 1.0.19 的本次协议支持配套云镜1.0.6；YAML、环境变量和资料卷保持原设置。手机原生云镜管理继续可用。
+Windows 1.1.2 的本次协议支持配套云镜1.1.2；YAML、环境变量和资料卷保持原设置。手机原生云镜管理继续可用。
 
 ## 本次更新
 
-- Windows 与云镜增加 iOS 控制端在账号设备目录及临时通道中的协议支持；iOS 仅作为控制端，不能生成被控码。本次没有发布 iOS 安装包。
-- 保留多电脑独立连接、卡片拖出与合并、布局记忆、按电脑隔离的登陆设置和历史断开时间。
-- 云镜升级至 1.0.6，提供 AMD64 / ARM64 在线镜像与离线包；Android 1.0.2 沿用原 APK。
-- 本次不含本地 HTTP/IP 候选功能；该功能留待 Windows 1.0.20 整合。当前平台地址仍需有效 HTTPS/WSS。
+- Windows 和安卓手机、平板支持 2560 × 1440 远程桌面；Windows 可为单台电脑保存，也可设置全局默认值。
+- 安卓设备页支持唤醒同账号下已配置的离线 Windows 电脑，发送请求后分别确认上线结果。
+- 云镜管理页适配桌面和手机，支持深浅色、账号与设备、当前会话、设置、中转异常和操作记录。
+- Windows 电脑间的独立文件互传继续保留；手机、平板与 Windows 双向互传随 1.1.3 新版预览展示，当前公开的 1.1.2 尚未开放移动端互传。
 
 ## 日常使用
 
